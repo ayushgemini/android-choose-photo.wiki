@@ -166,6 +166,8 @@ Now you need to Override onRequestPermissionsResult where you will handle your p
     } 
 ----
 
+== Choose Image from Camera and Gallery
+
 Now let's see chooseImage function, which will show a dialog with three option 
 
 1. Take Photo
